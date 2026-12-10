@@ -8,12 +8,12 @@ Gate: UTF-8 text, 1-199 characters, not only whitespace, exactly one sentence.
 import os
 import re
 
-JOKE = "IT finally fixed the office Wi-Fi, and productivity dropped 40% because now everyone can actually load their job applications."
+JOKE = "HR said my feedback was anonymous, so I signed it with my employee ID."
 
 OUTPUT_PATH = "/output/entry.txt"
 MAX_CHARS = 199
 # The joke must be plainly about office life, so require an office word.
-OFFICE_WORDS = ("office", "meeting", "inbox", "coworker", "manager", "boss", "IT", "Wi-Fi", "productivity")
+OFFICE_WORDS = ("office", "meeting", "inbox", "coworker", "manager", "boss", "IT", "Wi-Fi", "productivity", "HR", "feedback", "employee")
 
 
 def main():

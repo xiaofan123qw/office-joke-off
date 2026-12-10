@@ -8,9 +8,9 @@ One original office-life joke, in a single sentence, for make.fun's "The One-Sen
 
 ## The joke
 
-> IT finally fixed the office Wi-Fi, and productivity dropped 40% because now everyone can actually load their job applications.
+> HR said my feedback was anonymous, so I signed it with my employee ID.
 
-126 characters, one sentence, plainly about office life: the fix everyone wanted backfires, because the only thing the faster Wi-Fi unlocks is the job hunt.
+70 characters, one sentence, plainly about office life: the promised anonymity backfires, because the "anonymous" feedback arrives signed with the employee ID.
 
 ## Run it
 
